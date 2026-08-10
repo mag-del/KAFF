@@ -1,18 +1,13 @@
-# KAFF
+# KAFF — AI Tools Directory
 
-KAFF is a simple AI and productivity tools directory built with React and Vite.
+A simple static AI tools directory.
 
-## Run locally
+## Files
+- `index.html` — main page
+- `src/main.js` — app content and functionality
+- `src/style.css` — design and responsive styling
+- `vercel.json` — Vercel routing configuration
 
-```bash
-npm install
-npm run dev
-```
-
-## Build
-
-```bash
-npm run build
-```
-
-The production output is created in `dist/`.
+## Deploy
+Upload all files to the GitHub repository, then import the repository into Vercel.
+No build command is required for this static version.
