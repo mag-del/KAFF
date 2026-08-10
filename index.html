@@ -1,15 +1,50 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#7c3aed" />
-  <meta name="description" content="KAFF — a simple AI tools directory." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="KAFF - AI Tools Directory">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
   <title>KAFF — AI Tools Directory</title>
-  <link rel="stylesheet" href="/src/style.css" />
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.js"></script>
+  <header class="topbar">
+    <div class="brand"><span class="logo">K</span><span>KAFF</span></div>
+    <button id="installBtn" class="install" hidden>Install App</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">AI TOOLS DIRECTORY</p>
+      <h1>Discover the right AI tool for the job.</h1>
+      <p class="sub">Find useful AI tools for studying, writing, images, coding, business and more.</p>
+      <div class="searchbox">
+        <span>⌕</span>
+        <input id="search" type="search" placeholder="Search AI tools..." autocomplete="off">
+      </div>
+    </section>
+
+    <section class="categories" aria-label="Categories">
+      <button class="chip active" data-cat="All">All</button>
+      <button class="chip" data-cat="Study">Study</button>
+      <button class="chip" data-cat="Writing">Writing</button>
+      <button class="chip" data-cat="Images">Images</button>
+      <button class="chip" data-cat="Coding">Coding</button>
+      <button class="chip" data-cat="Business">Business</button>
+    </section>
+
+    <section class="tools">
+      <div class="section-head">
+        <h2>Popular tools</h2><span id="count"></span>
+      </div>
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer>KAFF • Your AI tools directory</footer>
+  <script src="/app.js"></script>
 </body>
 </html>
