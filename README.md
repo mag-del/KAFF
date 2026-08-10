@@ -1,13 +1,5 @@
-# KAFF — AI Tools Directory
+# KAFF
+KAFF is a mobile-first AI tools directory. This version is a static app, so it can be deployed directly to Vercel with no build step.
 
-A simple static AI tools directory.
-
-## Files
-- `index.html` — main page
-- `src/main.js` — app content and functionality
-- `src/style.css` — design and responsive styling
-- `vercel.json` — Vercel routing configuration
-
-## Deploy
-Upload all files to the GitHub repository, then import the repository into Vercel.
-No build command is required for this static version.
+## Deploy to Vercel
+Import the GitHub repository and leave Framework Preset as **Other** (or Vercel's static option). No build command is required and the output directory is `.`.
